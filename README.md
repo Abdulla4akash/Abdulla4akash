@@ -66,7 +66,6 @@ The repositories state their limits. Inconclusive and negative results stay in t
 - **MSc Artificial Intelligence**, University of Manchester, 2026. Distinction. Commonwealth Scholarship.
 - **MSc Computer Science and Engineering**, BRAC University, 2025. CGPA 4.00/4.00.
 - **BSc Computer Science and Engineering**, BRAC University, 2021. CGPA 3.70/4.00.
-- **Principal Investigator**, Intelligent Systems for Health, a nonprofit group for implementation-science and health-systems research in Bangladesh.
 - **Research Assistant**, Computer Vision and Intelligent Systems Lab, BRAC University, 2021 to 2023.
 
 ## Contact
